@@ -1,0 +1,54 @@
+.header-wrapper {
+  position: sticky;
+  top: 0;
+  background-color: #ffffff;
+}
+
+.logo {
+  display: inline-block;
+  margin: 22px 1006px 22px 79px;
+}
+
+.main-navigation {
+  display: inline-block;
+}
+
+.nav-links {
+  padding-left: 0px;
+  font-size: 14px;
+  font-weight: 400;
+  color: #05073c;
+}
+
+.nav-links-item {
+  display: inline-block;
+  margin-right: 62px;
+}
+
+.nav-links-item-sign-up {
+  display: inline-block;
+  margin-right: 30px;
+}
+
+.nav-links-item-log-in {
+  display: inline-block;
+  margin-right: 113px;
+  font-weight: 500;
+  color: #fff;
+  background-color: #eb662b;
+  border-radius: 200px;
+  padding: 12px 21px;
+}
+
+.hero {
+  border-radius: 12px;
+}
+
+.hero-section-image {
+  position: absolute;
+}
+
+.hero-section-text {
+  position: relative;
+  text-align: center;
+}
