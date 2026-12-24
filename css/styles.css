@@ -42,13 +42,35 @@
 
 .hero {
   border-radius: 12px;
-}
-
-.hero-section-image {
-  position: absolute;
+  position: relative;
 }
 
 .hero-section-text {
-  position: relative;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
   text-align: center;
+}
+
+.hero-section-header {
+  font-size: 70px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.hero-section-description {
+  font-size: 15px;
+  font-weight: 400;
+  color: #ffffff;
+}
+
+.hero-section-btn {
+  display: inline-block;
+  font-size: 14px;
+  font-weight: 500;
+  color: #ffffff;
+  background-color: #eb662b;
+  border-radius: 200px;
+  padding: 12px 14px;
 }
